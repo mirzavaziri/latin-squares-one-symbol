@@ -28,3 +28,7 @@ In the output of `enumerate_squares`, the first line of counts lists the reduced
 ## Data source
 
 The numbers of 4 × n Latin rectangles in Table 3 are from [OEIS A000573](https://oeis.org/A000573).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
